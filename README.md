@@ -86,7 +86,7 @@ Suggestion: Add ')' at the end of the formula.
 | Analytics | Vercel Web Analytics for production page visits; sheet data stays local |
 | Testing | Vitest |
 | Code quality | knip (unused code), `tsc --noEmit` |
-| CI / security | GitHub Actions, `npm audit`, Dependabot, strict security headers (CSP, HSTS, frame-ancestors) |
+| CI / security | GitHub Actions, `npm audit`, Dependabot, strict security headers (CSP, HSTS, frame-ancestors limited to the app and abgupta.me) |
 | Hosting | Vercel |
 
 ## Getting started

@@ -5,6 +5,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.3.15] - 2026-12-10
+
+### Changed
+- **The portfolio can show GridCalc live.** Framing was refused everywhere (`frame-ancestors 'none'` and `X-Frame-Options: DENY`); `frame-ancestors` now allows the app itself and [abgupta.me](https://abgupta.me), whose browser shows the author's projects, and nothing else. `X-Frame-Options` is dropped, since it can't name an allowed origin.
+
 ## [0.3.14] - 2026-10-15
 
 ### Changed
