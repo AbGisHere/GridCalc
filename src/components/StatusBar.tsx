@@ -2,6 +2,7 @@
 
 import type { RecalcStats } from '@/engine/engine';
 import { formatNumber } from '@/engine/values';
+import { Credit } from './Credit';
 import { DOCS } from './HelpContent';
 import { ToolMenu } from './ToolMenu';
 
@@ -191,6 +192,7 @@ export function StatusBar({ saveState, onExport, onBackup, stats, recalc, render
           )}
         </ToolMenu>
       </div>
+      <Credit />
     </footer>
   );
 }

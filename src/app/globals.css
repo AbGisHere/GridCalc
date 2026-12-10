@@ -2293,6 +2293,55 @@ kbd {
   }
 }
 
+/* ------------------------------------------------------------------ author credit */
+/* Quiet: the surrounding muted text, the link marked only by a thin underline until hovered. */
+.credit {
+  margin: 0;
+  color: var(--chrome-muted);
+  font-size: var(--text-xs);
+  white-space: nowrap;
+}
+
+.credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  border-radius: 2px;
+}
+
+.credit a:hover {
+  color: var(--fg);
+  text-decoration-color: currentColor;
+}
+
+.boot .credit,
+.status-page .credit {
+  margin-top: 16px;
+  color: var(--muted);
+}
+
+/* On a phone the engine metrics take the bar's second line, so the credit stays on the first, at its end. */
+@media (max-width: 760px) {
+  .status-bar .credit {
+    margin-left: auto;
+  }
+  /* Without this an empty selection-stats block still claims 24ch and pushes the credit onto a line of its own. */
+  .status-left {
+    flex-basis: auto;
+  }
+  .status-right {
+    order: 1;
+  }
+}
+
+@media (max-width: 389px) {
+  .app:has(.diag) .status-bar .credit {
+    display: none;
+  }
+}
+
 /* ------------------------------------------------------------------ engine metrics help */
 .status-bar {
   position: relative;

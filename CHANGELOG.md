@@ -11,6 +11,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - **Search and share metadata.** The title now says what GridCalc is; Open Graph gains the site name, locale and a 1200 × 630 share image (`opengraph-image.tsx`, the icon and name in the app's palette, with its alt text), and the Twitter card is `summary_large_image`. A `WebApplication` JSON-LD block names the app, its URL, description and author.
 - A web app manifest and an Apple touch icon (`apple-icon.tsx`, the favicon at 180 × 180), both linked from every page.
 - The loading state carries a short visually hidden description of the app, so the server-rendered page has real text before the sheet loads. It looks the same.
+- **An author credit.** "by Abhinav Gupta", linked to [abgupta.me](https://abgupta.me) with `rel="author"`, sits at the end of the status bar (on the first line on phones), under the loading state and on the 404 and error pages, in the bar's own muted colour in every theme.
+
+### Security
+- Next.js 16.4.2 → 16.4.5, which clears its moderate advisories (`npm audit` is clean again).
 
 ## [0.3.15] - 2026-12-10
 

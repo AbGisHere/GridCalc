@@ -1,6 +1,7 @@
 'use client';
 
 import dynamic from 'next/dynamic';
+import { Credit } from './Credit';
 
 /**
  * The spreadsheet is entirely client-side (viewport measurement, keyboard, clipboard,
@@ -17,6 +18,7 @@ const Spreadsheet = dynamic(() => import('./Spreadsheet'), {
         evaluator and a dependency graph that recalculates only the cells a change affects, on a virtualized
         100,000 × 100 grid.
       </p>
+      <Credit />
     </main>
   ),
 });

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { Credit } from './Credit';
 
 interface Props {
   /** Shown as a spreadsheet error value, e.g. #REF! or #ERROR!. */
@@ -19,6 +20,7 @@ export default function StatusPage({ code, formula, title, message, children }: 
       <h1>{title}</h1>
       <p>{message}</p>
       <div className="status-actions">{children}</div>
+      <Credit />
     </main>
   );
 }

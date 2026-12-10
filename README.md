@@ -65,6 +65,7 @@ For Vercel deployments, enable **Web Analytics** in the project's Vercel dashboa
 - Diagnostics dock below the sheet, above the error count, with the formula lined up under the formula bar's text. They never cover cells, and opening them doesn't move the sheet.
 - Live diagnostics appear once you pause typing, and not while the autocomplete is open, so a half-typed name isn't flagged.
 - Errors that flow in from other cells name their source and link to it.
+- The status bar ends in a small author credit linking to [abgupta.me](https://abgupta.me); the loading state and the 404 and error pages carry it too.
 - The status bar counts the sheet's errors; **Next** (or F8 / Shift+F8) jumps from one to the next, so they're easy to reach on a phone too. **Ctrl/⌘ + .** applies the suggested fix, and the status bar then says how many errors are left.
 - Committing a formula that doesn't parse keeps the selection on it, as Excel does, so its diagnosis opens in place.
 
