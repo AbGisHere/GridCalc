@@ -12,6 +12,11 @@ const Spreadsheet = dynamic(() => import('./Spreadsheet'), {
     <main className="boot">
       <h1 className="brand-name">GridCalc</h1>
       <p>Loading…</p>
+      <p className="sr-only">
+        A spreadsheet that runs in the browser, with a formula engine written from scratch: a lexer, a Pratt parser, an
+        evaluator and a dependency graph that recalculates only the cells a change affects, on a virtualized
+        100,000 × 100 grid.
+      </p>
     </main>
   ),
 });

@@ -5,6 +5,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.3.16] - 2026-12-10
+
+### Added
+- **Search and share metadata.** The title now says what GridCalc is; Open Graph gains the site name, locale and a 1200 × 630 share image (`opengraph-image.tsx`, the icon and name in the app's palette, with its alt text), and the Twitter card is `summary_large_image`. A `WebApplication` JSON-LD block names the app, its URL, description and author.
+- A web app manifest and an Apple touch icon (`apple-icon.tsx`, the favicon at 180 × 180), both linked from every page.
+- The loading state carries a short visually hidden description of the app, so the server-rendered page has real text before the sheet loads. It looks the same.
+
 ## [0.3.15] - 2026-12-10
 
 ### Changed

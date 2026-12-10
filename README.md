@@ -151,7 +151,7 @@ See **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** for the full explanation. I
 
 ```
 src/
-  app/                 Next.js App Router entry (layout, page, 404/error pages, robots, sitemap, styles)
+  app/                 Next.js App Router entry (layout with metadata and JSON-LD, page, 404/error pages, robots, sitemap, manifest, icons, share image, styles)
   engine/              Framework-free calculation engine
     lexer.ts           Tokenizer with positions and typo diagnostics
     parser.ts          Pratt parser, validation, verified fix suggestions
